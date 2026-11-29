@@ -2,8 +2,21 @@
  "date": "2026-11-30",
  "v": 1,
  "seed": "2026-11-30",
- "made": "2026-11-28",
+ "made": "2026-11-29",
  "events": [
+  {
+   "start": "2026-11-30",
+   "id": "r108",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
   {
    "start": "2026-11-30",
    "id": "r107",
@@ -15,18 +28,6 @@
    "h": "Gdańsk's Christmas market runs every day until 23 December",
    "src": "Super Express",
    "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
-  },
-  {
-   "start": "2026-11-30",
-   "id": "r108",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "hamburg",
-   "sev": 1,
-   "days": 1,
-   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
-   "src": "hamburg.de",
-   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
   },
   {
    "start": "2026-11-30",
@@ -52,6 +53,30 @@
    "h": "Panama Canal allows 34 ships a day and a deeper draft",
    "src": "gCaptain",
    "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
+  },
+  {
+   "start": "2026-11-30",
+   "id": "r111",
+   "cat": "tech",
+   "tpl": "phonelaunch",
+   "sev": 1,
+   "days": 1,
+   "h": "Cyber Monday online sales are on Monday",
+   "src": "Punchbowl",
+   "url": "https://www.punchbowl.com/holidays/cyber-monday"
+  },
+  {
+   "start": "2026-11-30",
+   "id": "r112",
+   "cat": "energy",
+   "tpl": "surplus",
+   "port": "singapore",
+   "good": "fuel",
+   "sev": 1,
+   "days": 1,
+   "h": "Singapore's fuel oil stocks are up 9% this month",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/singapore-fuel-oil-inventories-rise-9-this-month/"
   }
  ],
  "gen": [
@@ -155,5 +180,6 @@
    "days": 1,
    "port": "fremantle"
   }
- ]
+ ],
+ "final": true
 }
