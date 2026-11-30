@@ -2,19 +2,20 @@
  "date": "2026-12-01",
  "v": 1,
  "seed": "2026-12-01",
- "made": "2026-11-29",
+ "made": "2026-11-30",
  "events": [
   {
    "start": "2026-12-01",
-   "id": "r114",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "hamburg",
-   "sev": 1,
+   "id": "r117",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "losangeles",
+   "sev": 2,
    "days": 1,
-   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
-   "src": "hamburg.de",
-   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+   "lead": true,
+   "h": "Heavy rain and a flood watch for Los Angeles on Tuesday",
+   "src": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lon=-118.38889&lat=33.93806"
   },
   {
    "start": "2026-12-01",
@@ -30,6 +31,18 @@
   },
   {
    "start": "2026-12-01",
+   "id": "r114",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-01",
    "id": "r115",
    "cat": "energy",
    "tpl": "dutycut",
@@ -42,16 +55,28 @@
   },
   {
    "start": "2026-12-01",
-   "id": "r116",
-   "cat": "ports",
-   "tpl": "lanelimit",
-   "a": "veracruz",
-   "b": "losangeles",
+   "id": "r118",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
    "sev": 1,
    "days": 1,
-   "h": "Panama Canal allows 34 ships a day and a deeper draft",
-   "src": "gCaptain",
-   "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
+   "h": "East Coast diesel costs almost two dollars more than last year",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  },
+  {
+   "start": "2026-12-01",
+   "id": "r119",
+   "cat": "energy",
+   "tpl": "surplus",
+   "port": "singapore",
+   "good": "fuel",
+   "sev": 1,
+   "days": 1,
+   "h": "Singapore's fuel oil stocks rose 9% in November",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/singapore-fuel-oil-inventories-rise-9-this-month/"
   }
  ],
  "gen": [
@@ -158,5 +183,6 @@
    "a": "melbourne",
    "b": "fremantle"
   }
- ]
+ ],
+ "final": true
 }
