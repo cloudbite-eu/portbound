@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-31",
+ "v": 1,
+ "seed": "2026-12-31",
+ "made": "2026-12-01",
+ "events": [],
+ "gen": [
+  {
+   "id": "h:2026-12-31:neu",
+   "tpl": "crane",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "rotterdam"
+  },
+  {
+   "id": "h:2026-12-31:med",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "istanbul",
+   "good": "fuel"
+  },
+  {
+   "id": "h:2026-12-31:nae",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 2,
+   "port": "newyork",
+   "good": "grain"
+  },
+  {
+   "id": "h:2026-12-31:ngm",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "veracruz"
+  },
+  {
+   "id": "h:2026-12-31:naw",
+   "tpl": "carshow",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "manzanillo"
+  },
+  {
+   "id": "h:2026-12-31:sam",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "riodejaneiro"
+  },
+  {
+   "id": "h:2026-12-31:eas",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 2,
+   "port": "qingdao"
+  },
+  {
+   "id": "h:2026-12-31:sea",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "a": "singapore",
+   "b": "hochiminh"
+  },
+  {
+   "id": "h:2026-12-31:sas",
+   "tpl": "festival",
+   "sev": 3,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "jebelali"
+  },
+  {
+   "id": "h:2026-12-31:afw",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "port": "lagos",
+   "good": "coffee"
+  },
+  {
+   "id": "h:2026-12-31:afs",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 1,
+   "a": "mombasa",
+   "b": "maputo"
+  },
+  {
+   "id": "h:2026-12-31:oce",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2026-12-31",
+   "days": 2,
+   "a": "sydney",
+   "b": "auckland"
+  },
+  {
+   "id": "w:2026-12-31",
+   "tpl": "frost",
+   "sev": 3,
+   "start": "2026-12-31",
+   "days": 1
+  }
+ ]
+}
