@@ -2,8 +2,95 @@
  "date": "2026-12-04",
  "v": 1,
  "seed": "2026-12-04",
- "made": "2026-12-01",
- "events": [],
+ "made": "2026-12-02",
+ "events": [
+  {
+   "start": "2026-12-04",
+   "id": "r130",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 2,
+   "days": 1,
+   "lead": true,
+   "h": "Dubai Shopping Festival opens today and runs for 45 days",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r131",
+   "cat": "ports",
+   "tpl": "strike",
+   "port": "genoa",
+   "sev": 2,
+   "days": 1,
+   "h": "Italy's 24-hour general strike reaches the ports today",
+   "src": "Ports Europe",
+   "url": "https://portseurope.com/december-4-general-strike-in-italy-to-affect-ports"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r132",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Gdańsk's Christmas market runs every day until 23 December",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r133",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r134",
+   "cat": "energy",
+   "tpl": "dutycut",
+   "port": "piraeus",
+   "sev": 1,
+   "days": 1,
+   "h": "Greek ferries get 16 cents a litre off fuel until year end",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/greece-moves-ahead-with-e32-million-ferry-fuel-support/"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r135",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal allows 34 ships a day and a deeper draft",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r136",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "East Coast diesel costs $1.76 a gallon more than a year ago",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-03:neu",

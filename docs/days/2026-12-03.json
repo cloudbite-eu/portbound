@@ -2,8 +2,21 @@
  "date": "2026-12-03",
  "v": 1,
  "seed": "2026-12-03",
- "made": "2026-12-01",
+ "made": "2026-12-02",
  "events": [
+  {
+   "start": "2026-12-03",
+   "id": "r129",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "East Coast diesel costs $1.76 a gallon more than a year ago",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  },
   {
    "start": "2026-12-03",
    "id": "r125",
@@ -156,5 +169,6 @@
    "days": 1,
    "port": "fremantle"
   }
- ]
+ ],
+ "final": true
 }
