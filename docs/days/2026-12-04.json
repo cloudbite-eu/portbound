@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "v": 1,
  "seed": "2026-12-04",
- "made": "2026-12-02",
+ "made": "2026-12-03",
  "events": [
   {
    "start": "2026-12-04",
@@ -86,9 +86,21 @@
    "port": "newyork",
    "sev": 1,
    "days": 1,
-   "h": "East Coast diesel costs $1.76 a gallon more than a year ago",
+   "h": "U.S. diesel costs $1.72 a gallon more than a year ago",
    "src": "U.S. Energy Information Administration",
    "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  },
+  {
+   "start": "2026-12-04",
+   "id": "r137",
+   "cat": "energy",
+   "tpl": "lngspike",
+   "port": "rotterdam",
+   "sev": 1,
+   "days": 1,
+   "h": "Europe outbids Asia for LNG by the widest gap in four years",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/us-lng-flowing-to-europe-as-premium-over-asia-at-four-year-high/"
   }
  ],
  "gen": [
@@ -193,5 +205,6 @@
    "days": 1,
    "port": "melbourne"
   }
- ]
+ ],
+ "final": true
 }
