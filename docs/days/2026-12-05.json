@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "v": 1,
  "seed": "2026-12-05",
- "made": "2026-12-03",
+ "made": "2026-12-04",
  "events": [
   {
    "start": "2026-12-05",
@@ -12,7 +12,6 @@
    "port": "hamburg",
    "sev": 1,
    "days": 1,
-   "lead": true,
    "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
    "src": "hamburg.de",
    "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
@@ -25,9 +24,10 @@
    "port": "gdansk",
    "sev": 1,
    "days": 1,
-   "h": "Gdańsk's Christmas market runs every day until 23 December",
+   "h": "Gdańsk's Christmas market runs until 23 December",
    "src": "Super Express",
-   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html",
+   "lead": true
   },
   {
    "start": "2026-12-05",
@@ -65,6 +65,30 @@
    "h": "Panama Canal allows 34 ships a day and a deeper draft",
    "src": "gCaptain",
    "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
+  },
+  {
+   "start": "2026-12-05",
+   "id": "r143",
+   "cat": "ports",
+   "tpl": "strike",
+   "port": "lehavre",
+   "sev": 1,
+   "days": 1,
+   "h": "French tug crews strike, holding up big ships at Le Havre",
+   "src": "Tendance Ouest",
+   "url": "https://www.tendanceouest.com/actualite-444741-le-havre-neuf-remorqueurs-immobilises-par-une-greve-reconductible"
+  },
+  {
+   "start": "2026-12-05",
+   "id": "r144",
+   "cat": "energy",
+   "tpl": "lngspike",
+   "port": "rotterdam",
+   "sev": 1,
+   "days": 1,
+   "h": "Europe pays the most over Asia for LNG in four years",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/us-lng-flowing-to-europe-as-premium-over-asia-at-four-year-high/"
   }
  ],
  "gen": [
@@ -176,5 +200,6 @@
    "start": "2026-12-05",
    "days": 1
   }
- ]
+ ],
+ "final": true
 }
