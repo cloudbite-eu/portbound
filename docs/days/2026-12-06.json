@@ -2,8 +2,21 @@
  "date": "2026-12-06",
  "v": 1,
  "seed": "2026-12-06",
- "made": "2026-12-04",
+ "made": "2026-12-05",
  "events": [
+  {
+   "start": "2026-12-06",
+   "id": "r150",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "busan",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Heavy rain and strong winds on Korea's south coast on Sunday",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/society/2026/12/05/rain-across-korea-this-weekend-with-strong-winds-thunder"
+  },
   {
    "start": "2026-12-06",
    "id": "r145",
@@ -12,7 +25,6 @@
    "port": "piraeus",
    "sev": 1,
    "days": 1,
-   "lead": true,
    "h": "Greek ferries get 16 cents a litre off fuel until year end",
    "src": "Hellenic Shipping News",
    "url": "https://www.hellenicshippingnews.com/greece-moves-ahead-with-e32-million-ferry-fuel-support/"
@@ -65,6 +77,18 @@
    "h": "Panama Canal allows 34 ships a day and a deeper draft",
    "src": "gCaptain",
    "url": "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
+  },
+  {
+   "start": "2026-12-06",
+   "id": "r151",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "East Coast diesel costs $1.66 a gallon more than a year ago",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
   }
  ],
  "gen": [
@@ -169,5 +193,6 @@
    "a": "brisbane",
    "b": "fremantle"
   }
- ]
+ ],
+ "final": true
 }
