@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "v": 1,
  "seed": "2026-12-08",
- "made": "2026-12-06",
+ "made": "2026-12-07",
  "events": [
   {
    "start": "2026-12-08",
@@ -65,6 +65,18 @@
    "h": "Panama Canal will cut its deepest draft after a record dry November",
    "src": "Hellenic Shipping News",
    "url": "https://www.hellenicshippingnews.com/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
+  },
+  {
+   "start": "2026-12-08",
+   "id": "r164",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "busan",
+   "sev": 1,
+   "days": 1,
+   "h": "Rain and strong winds on Korea's coasts last into Tuesday",
+   "src": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008880986"
   }
  ],
  "gen": [
@@ -177,5 +189,6 @@
    "start": "2026-12-08",
    "days": 1
   }
- ]
+ ],
+ "final": true
 }
