@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "v": 1,
  "seed": "2026-12-09",
- "made": "2026-12-07",
+ "made": "2026-12-08",
  "events": [
   {
    "start": "2026-12-09",
@@ -24,6 +24,7 @@
    "port": "gdansk",
    "sev": 1,
    "days": 1,
+   "lead": true,
    "h": "Gdańsk's Christmas market runs until 23 December",
    "src": "Super Express",
    "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
@@ -51,6 +52,32 @@
    "h": "Greek ferries get 16 cents a litre off fuel until year end",
    "src": "Hellenic Shipping News",
    "url": "https://www.hellenicshippingnews.com/greece-moves-ahead-with-e32-million-ferry-fuel-support/"
+  },
+  {
+   "start": "2026-12-09",
+   "id": "r174",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
+  {
+   "start": "2026-12-09",
+   "id": "r175",
+   "cat": "energy",
+   "tpl": "surplus",
+   "good": "fuel",
+   "port": "houston",
+   "sev": 1,
+   "days": 1,
+   "h": "U.S. diesel drops under $5.50 a gallon, lowest since August",
+   "src": "OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html"
   }
  ],
  "gen": [
@@ -161,5 +188,6 @@
    "start": "2026-12-09",
    "days": 1
   }
- ]
+ ],
+ "final": true
 }
