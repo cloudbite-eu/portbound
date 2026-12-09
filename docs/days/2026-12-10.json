@@ -2,8 +2,33 @@
  "date": "2026-12-10",
  "v": 1,
  "seed": "2026-12-10",
- "made": "2026-12-08",
+ "made": "2026-12-09",
  "events": [
+  {
+   "start": "2026-12-10",
+   "id": "r181",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "West Coast diesel costs nearly $1.90 a gallon more than last year",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  },
+  {
+   "start": "2026-12-10",
+   "id": "r182",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 1,
+   "days": 1,
+   "h": "Temperatures fall sharply around Tokyo, a high of only 9°C",
+   "src": "Japan Weather Association (tenki.jp)",
+   "url": "https://tenki.jp/forecaster/s_ono/2026/12/08/41578.html"
+  },
   {
    "start": "2026-12-10",
    "id": "r176",
@@ -168,5 +193,6 @@
    "days": 2,
    "port": "sydney"
   }
- ]
+ ],
+ "final": true
 }
