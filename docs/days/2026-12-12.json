@@ -167,5 +167,6 @@
    "port": "brisbane",
    "good": "coffee"
   }
- ]
+ ],
+ "final": true
 }
