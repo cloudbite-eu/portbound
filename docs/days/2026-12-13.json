@@ -168,5 +168,6 @@
    "a": "brisbane",
    "b": "fremantle"
   }
- ]
+ ],
+ "final": true
 }
