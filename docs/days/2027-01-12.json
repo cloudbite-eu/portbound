@@ -1,0 +1,108 @@
+{
+ "date": "2027-01-12",
+ "v": 1,
+ "seed": "2027-01-12",
+ "made": "2026-12-13",
+ "events": [],
+ "gen": [
+  {
+   "id": "h:2027-01-12:neu",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "gdansk"
+  },
+  {
+   "id": "h:2027-01-12:med",
+   "tpl": "surplus",
+   "sev": 3,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "istanbul",
+   "good": "coffee"
+  },
+  {
+   "id": "h:2027-01-12:nae",
+   "tpl": "carshow",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 2,
+   "port": "montreal"
+  },
+  {
+   "id": "h:2027-01-12:ngm",
+   "tpl": "pirates",
+   "sev": 3,
+   "start": "2027-01-12",
+   "days": 1,
+   "a": "veracruz",
+   "b": "cartagena"
+  },
+  {
+   "id": "h:2027-01-12:naw",
+   "tpl": "dutycut",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "manzanillo"
+  },
+  {
+   "id": "h:2027-01-12:sam",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 2,
+   "port": "callao",
+   "good": "lng"
+  },
+  {
+   "id": "h:2027-01-12:eas",
+   "tpl": "strike",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "qingdao"
+  },
+  {
+   "id": "h:2027-01-12:sea",
+   "tpl": "carshow",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "hochiminh"
+  },
+  {
+   "id": "h:2027-01-12:sas",
+   "tpl": "dutycut",
+   "sev": 3,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "mumbai"
+  },
+  {
+   "id": "h:2027-01-12:afw",
+   "tpl": "dutycut",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "lagos"
+  },
+  {
+   "id": "h:2027-01-12:afs",
+   "tpl": "strike",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 1,
+   "port": "maputo"
+  },
+  {
+   "id": "h:2027-01-12:oce",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2027-01-12",
+   "days": 2,
+   "port": "brisbane"
+  }
+ ]
+}

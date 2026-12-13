@@ -2,8 +2,94 @@
  "date": "2026-12-15",
  "v": 1,
  "seed": "2026-12-15",
- "made": "2026-12-12",
- "events": [],
+ "made": "2026-12-13",
+ "events": [
+  {
+   "start": "2026-12-15",
+   "id": "r212",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-15",
+   "id": "r213",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Gdańsk's Christmas market runs until 23 December",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-15",
+   "id": "r214",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-15",
+   "id": "r215",
+   "cat": "energy",
+   "tpl": "dutycut",
+   "port": "piraeus",
+   "sev": 1,
+   "days": 1,
+   "h": "Greek ferries get 16 cents a litre off fuel until year end",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/greece-moves-ahead-with-e32-million-ferry-fuel-support/"
+  },
+  {
+   "start": "2026-12-15",
+   "id": "r216",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
+  {
+   "start": "2026-12-14",
+   "id": "r209",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 1,
+   "days": 2,
+   "h": "Midwinter cold reaches Tokyo from Monday after a mild spell",
+   "src": "Japan Weather Association (tenki.jp)",
+   "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/12/41619.html"
+  },
+  {
+   "start": "2026-12-14",
+   "id": "r210",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "newyork",
+   "sev": 1,
+   "days": 2,
+   "h": "Heavy rain soaks the U.S. East Coast on Monday and Tuesday",
+   "src": "FOX 5 New York",
+   "url": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-15:neu",
