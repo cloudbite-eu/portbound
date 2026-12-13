@@ -1,7 +1,10 @@
-# Tomorrow's paper, final before any time zone reaches tomorrow (round 14). The news task finalises tomorrow's day file
-# at 06:10 UTC, with a catch-up at 08:10; this workflow is the site's own safety net at 08:30 and 09:15 UTC: a draft
-# becomes final with the news it has, and with no file at all a quiet day's file is written. At 10:00 UTC the first time
-# zone (UTC+14) reaches tomorrow; from then on the file never changes. The day's run is built only from a final file.
+# Tomorrow's paper, final before tomorrow begins (round 14). The news task finalises tomorrow's day file at 06:10 UTC,
+# with a catch-up at 07:10; this workflow is the site's own safety net from 08:30 UTC: a draft becomes final with the
+# news it has, and with no file at all a quiet day's file is written. The day's run is built only from a final file,
+# which never changes after.
+# 13 Dec 2026: GitHub ran the schedule 9 to 16 hours late, past midnight, and the script took the day after tomorrow for
+# tomorrow (no fresh news from 11 to 14 Dec). It now makes tomorrow final only from 08:00 UTC, and today's if a late run
+# finds it not final; the schedule has five times, so that one late or dropped run is covered by the next.
 # Run by hand (Actions, this workflow, Run workflow) with a date to make that date final now.
 name: Make tomorrow's paper final
 
@@ -9,6 +12,9 @@ on:
   schedule:
     - cron: '30 8 * * *'
     - cron: '15 9 * * *'
+    - cron: '20 12 * * *'
+    - cron: '20 16 * * *'
+    - cron: '20 20 * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -46,7 +52,7 @@ jobs:
         id: publish
         run: |
           if git diff --quiet -- docs/days && [ -z "$(git status --porcelain -- docs/days)" ]; then echo "Nothing to publish."; exit 0; fi
-          d="${{ inputs.date }}"; [ -n "$d" ] || d=$(date -u -d tomorrow +%F)
+          d="${{ inputs.date }}"; [ -n "$d" ] || d=$(git status --porcelain -- docs/days | sed -E 's#.*docs/days/([0-9-]+)\.json#\1#' | sort | tr '\n' ' ' | sed 's/ $//')
           git add docs/days
           git -c user.name="Portbound" -c user.email="hello@cloudbite.eu" commit -q -m "Final day file of $d"
           for i in 1 2 3; do
