@@ -34,6 +34,9 @@ def finalise(folder, date, today):
     with open(path, 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(day, ensure_ascii=False, indent=1) + '\n')
     print(what)
+    if not any(e.get('lead') for e in day.get('events', [])):
+        # The news task should have made this day final with a fresh lead. Shown as a warning on the run's page.
+        print('::warning::%s went final from the safety net with no lead: check the news task' % date)
 
 
 def main(folder, date=None, now=None):
