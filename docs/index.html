@@ -16,9 +16,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Portbound: today's run on an iPhone">
 <meta name="twitter:card" content="summary_large_image">
-<!-- from the App Store release: Safari's Smart App Banner
+<!-- Safari's Smart App Banner (on the App Store since 5 December 2026) -->
 <meta name="apple-itunes-app" content="app-id=6832214671">
--->
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -28,6 +27,12 @@
 <main>
   <h1>Today's news moves today's prices.</h1>
   <p class="lead">One run a day, the same for every player, set where the day's real news is.</p>
+
+  <section class="dare card" id="dare" hidden>
+    <p class="dare-head" id="dare-head"></p>
+    <p class="dare-say" id="dare-say"></p>
+    <p><a class="store" href="https://apps.apple.com/app/id6832214671">Get Portbound on the App Store</a></p>
+  </section>
 
   <section class="today card" id="today" hidden>
     <p class="today-no" id="today-no"></p>
@@ -42,7 +47,7 @@
     <figure><img src="img/run-3.jpg" width="600" height="1298" alt="The result: three trips, a score out of 100 and the captain's score"><figcaption>Three trips, a score out of 100.</figcaption></figure>
   </div>
 
-  <p class="avail"><span class="mark">Coming to iPhone</span> Now in testing.</p>
+  <p class="avail"><a class="store" href="https://apps.apple.com/app/id6832214671">Get Portbound on the App Store</a> Free on iPhone.</p>
   <p>Between runs, build a trade empire: ship coffee, phones, coats and more between 60 real ports, grow a fleet and
   race the rival trading houses, in a world moved every day by that day's news.</p>
   <div class="card">
@@ -51,9 +56,20 @@
 </main>
 <footer>© 2026 Lukasz Abramowicz</footer>
 <script>
-// today's run, from today's day file (the same file every player's game reads): where it is and the news that set it
+// today's run, from today's day file (the same file every player's game reads): where it is and the news that set it.
+// The game's day is the world's, UTC, and its runs are numbered from 16 November 2026, run #1 (13 Dec 2026: the page
+// took the phone's own date and the numbers of before the launch)
 (function () {
-  var d = new Date(), date = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  var date = new Date().toISOString().slice(0, 10), p = date.split('-');
+  var no = Math.max(1, Math.round((Date.UTC(+p[0], +p[1] - 1, +p[2]) - Date.UTC(2026, 10, 16)) / 864e5) + 1);
+  // a friend's dare, from the game's share line: ?n=<the run's number>&s=<the score> (or the same after #)
+  var q = new URLSearchParams((location.search || '').slice(1) || (location.hash || '').slice(1));
+  var dn = parseInt(q.get('n'), 10), ds = parseInt(q.get('s'), 10);
+  if (dn >= 1 && dn < 100000 && ds >= 0 && ds <= 100) {
+    document.getElementById('dare-head').textContent = ds >= 100 ? 'A friend scored 100 in Portbound #' + dn + '. Can you match it?' : 'A friend scored ' + ds + ' in Portbound #' + dn + '. Can you beat it?';
+    document.getElementById('dare-say').textContent = dn === no ? "It is today's run, the same for every player, open until midnight UTC." : dn < no ? "That run is over. Today's is Portbound #" + no + ', open until midnight UTC.' : "Today's run is Portbound #" + no + '.';
+    document.getElementById('dare').hidden = false;
+  }
   var get = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
   Promise.all([get('days/' + date + '.json'), get('places.json')]).then(function (a) {
     var f = a[0], P = a[1];
@@ -64,7 +80,6 @@
     var place = e.port || e.b || null;
     if (!region && place && P.ports[place]) region = P.regions[P.ports[place][1]];
     if (!h) return;
-    var day1 = Date.UTC(2026, 10, 7), p = date.split('-'), no = Math.max(1, Math.round((Date.UTC(+p[0], +p[1] - 1, +p[2]) - day1) / 864e5) + 1);
     document.getElementById('today-no').textContent = 'Portbound #' + no;
     document.getElementById('today-where').textContent = region ? "Today's run: " + region : "Today's run";
     document.getElementById('today-head').textContent = h;
