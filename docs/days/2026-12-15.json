@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "v": 1,
  "seed": "2026-12-15",
- "made": "2026-12-13",
+ "made": "2026-12-14",
  "events": [
   {
    "start": "2026-12-15",
@@ -75,7 +75,8 @@
    "days": 2,
    "h": "Midwinter cold reaches Tokyo from Monday after a mild spell",
    "src": "Japan Weather Association (tenki.jp)",
-   "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/12/41619.html"
+   "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/12/41619.html",
+   "lead": true
   },
   {
    "start": "2026-12-14",
@@ -192,5 +193,6 @@
    "days": 1,
    "port": "sydney"
   }
- ]
+ ],
+ "final": true
 }
