@@ -1,0 +1,109 @@
+{
+ "date": "2027-01-14",
+ "v": 1,
+ "seed": "2027-01-14",
+ "made": "2026-12-15",
+ "events": [],
+ "gen": [
+  {
+   "id": "h:2027-01-14:neu",
+   "tpl": "crane",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 1,
+   "port": "gdansk"
+  },
+  {
+   "id": "h:2027-01-14:med",
+   "tpl": "fuelspike",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "valencia"
+  },
+  {
+   "id": "h:2027-01-14:nae",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "savannah",
+   "good": "chips"
+  },
+  {
+   "id": "h:2027-01-14:ngm",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "miami"
+  },
+  {
+   "id": "h:2027-01-14:naw",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 1,
+   "a": "oakland",
+   "b": "seattle"
+  },
+  {
+   "id": "h:2027-01-14:sam",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "riodejaneiro"
+  },
+  {
+   "id": "h:2027-01-14:eas",
+   "tpl": "surplus",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "shanghai",
+   "good": "chips"
+  },
+  {
+   "id": "h:2027-01-14:sea",
+   "tpl": "fuelspike",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "portklang"
+  },
+  {
+   "id": "h:2027-01-14:sas",
+   "tpl": "crane",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 1,
+   "port": "chennai"
+  },
+  {
+   "id": "h:2027-01-14:afw",
+   "tpl": "strike",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 1,
+   "port": "dakar"
+  },
+  {
+   "id": "h:2027-01-14:afs",
+   "tpl": "surplus",
+   "sev": 3,
+   "start": "2027-01-14",
+   "days": 1,
+   "port": "mombasa",
+   "good": "coffee"
+  },
+  {
+   "id": "h:2027-01-14:oce",
+   "tpl": "heatwave",
+   "sev": 2,
+   "start": "2027-01-14",
+   "days": 2,
+   "port": "melbourne"
+  }
+ ]
+}

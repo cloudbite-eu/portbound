@@ -2,19 +2,55 @@
  "date": "2026-12-16",
  "v": 1,
  "seed": "2026-12-16",
- "made": "2026-12-14",
+ "made": "2026-12-15",
  "events": [
   {
    "start": "2026-12-16",
-   "id": "r217",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "hamburg",
+   "id": "r222",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "montreal",
    "sev": 1,
    "days": 1,
-   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
-   "src": "hamburg.de",
-   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+   "lead": true,
+   "h": "Montreal expects its first real snow of the winter on Wednesday",
+   "src": "Environment Canada",
+   "url": "https://weather.gc.ca/en/location/index.html?coords=45.529%2C-73.562"
+  },
+  {
+   "start": "2026-12-16",
+   "id": "r223",
+   "cat": "weather",
+   "tpl": "heatwave",
+   "port": "brisbane",
+   "sev": 2,
+   "days": 2,
+   "h": "Severe heatwave holds Brisbane in the mid-30s until Thursday",
+   "src": "Wisevoter, from Australia's Bureau of Meteorology",
+   "url": "https://wisevoter.com/world/au/qld/2026/12/15/queensland-severe-heatwave-december-forecast"
+  },
+  {
+   "start": "2026-12-16",
+   "id": "r224",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 1,
+   "days": 1,
+   "h": "Tokyo wakes to 3°C, its coldest morning of the season so far",
+   "src": "Japan Weather Association (tenki.jp)",
+   "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/13/41628.html"
+  },
+  {
+   "start": "2026-12-16",
+   "id": "r225",
+   "cat": "tech",
+   "tpl": "chipshortage",
+   "sev": 2,
+   "days": 1,
+   "h": "Memory chips stay scarce, with no relief expected before 2028",
+   "src": "DigitalToday",
+   "url": "https://www.digitaltoday.co.kr/en/view/137133/memory-chip-prices-unlikely-to-fall-until-2028-as-smartphone-pc-shipments-seen-sliding"
   },
   {
    "start": "2026-12-16",
@@ -168,5 +204,6 @@
    "days": 1,
    "port": "sydney"
   }
- ]
+ ],
+ "final": true
 }
