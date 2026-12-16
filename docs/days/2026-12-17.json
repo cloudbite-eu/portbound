@@ -2,19 +2,68 @@
  "date": "2026-12-17",
  "v": 1,
  "seed": "2026-12-17",
- "made": "2026-12-15",
+ "made": "2026-12-16",
  "events": [
   {
    "start": "2026-12-17",
-   "id": "r226",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "hamburg",
+   "id": "r232",
+   "cat": "weather",
+   "tpl": "storm",
    "sev": 1,
    "days": 1,
-   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
-   "src": "hamburg.de",
-   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+   "lead": true,
+   "h": "A wetter, stronger storm reaches Seattle and the Northwest late Thursday",
+   "src": "Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/pacific-storm-train-keeps-rolling-170858071.html",
+   "port": "seattle"
+  },
+  {
+   "start": "2026-12-17",
+   "id": "r233",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "halifax",
+   "sev": 2,
+   "days": 1,
+   "h": "Gusts could pass 90 km/h around Halifax early Thursday",
+   "src": "Canada News Media, from Environment Canada",
+   "url": "https://canadanewsmedia.ca/maritimes-wind-statement-wednesday-night-thursday"
+  },
+  {
+   "start": "2026-12-17",
+   "id": "r234",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "busan",
+   "sev": 1,
+   "days": 1,
+   "h": "Korea gets rain, then gusts near 55 km/h on Thursday",
+   "src": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/korea/heavy-snow-fierce-winds-to-hit-gangwon-before-nationwide-freeze/13025646"
+  },
+  {
+   "start": "2026-12-17",
+   "id": "r235",
+   "cat": "weather",
+   "tpl": "heatwave",
+   "port": "brisbane",
+   "sev": 1,
+   "days": 1,
+   "h": "Brisbane stays hot on Thursday, with a high of 33°C",
+   "src": "Bureau of Meteorology, Australia",
+   "url": "https://www.bom.gov.au/places/qld/brisbane-city/forecast/"
+  },
+  {
+   "start": "2026-12-17",
+   "id": "r236",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "genoa",
+   "sev": 1,
+   "days": 1,
+   "h": "Seas turn very rough off Genoa by Thursday evening",
+   "src": "Limet (Centro Meteo Ligure)",
+   "url": "https://www.centrometeoligure.com/meteo-liguria/"
   },
   {
    "start": "2026-12-17",
@@ -42,31 +91,6 @@
   },
   {
    "start": "2026-12-17",
-   "id": "r229",
-   "cat": "energy",
-   "tpl": "dutycut",
-   "port": "piraeus",
-   "sev": 1,
-   "days": 1,
-   "h": "Greek ferries get 16 cents a litre off fuel until year end",
-   "src": "Hellenic Shipping News",
-   "url": "https://www.hellenicshippingnews.com/greece-moves-ahead-with-e32-million-ferry-fuel-support/"
-  },
-  {
-   "start": "2026-12-17",
-   "id": "r230",
-   "cat": "ports",
-   "tpl": "lanelimit",
-   "a": "veracruz",
-   "b": "losangeles",
-   "sev": 1,
-   "days": 1,
-   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
-   "src": "Panama Canal Authority",
-   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
-  },
-  {
-   "start": "2026-12-17",
    "id": "r231",
    "cat": "tech",
    "tpl": "chipshortage",
@@ -75,18 +99,6 @@
    "h": "Memory chips stay scarce, with no relief expected before 2028",
    "src": "DigitalToday",
    "url": "https://www.digitaltoday.co.kr/en/view/137133/memory-chip-prices-unlikely-to-fall-until-2028-as-smartphone-pc-shipments-seen-sliding"
-  },
-  {
-   "start": "2026-12-16",
-   "id": "r223",
-   "cat": "weather",
-   "tpl": "heatwave",
-   "port": "brisbane",
-   "sev": 2,
-   "days": 2,
-   "h": "Severe heatwave holds Brisbane in the mid-30s until Thursday",
-   "src": "Wisevoter, from Australia's Bureau of Meteorology",
-   "url": "https://wisevoter.com/world/au/qld/2026/12/15/queensland-severe-heatwave-december-forecast"
   }
  ],
  "gen": [
@@ -194,5 +206,6 @@
    "port": "melbourne",
    "good": "cars"
   }
- ]
+ ],
+ "final": true
 }

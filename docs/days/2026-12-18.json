@@ -2,8 +2,82 @@
  "date": "2026-12-18",
  "v": 1,
  "seed": "2026-12-18",
- "made": "2026-12-15",
- "events": [],
+ "made": "2026-12-16",
+ "events": [
+  {
+   "start": "2026-12-18",
+   "id": "r237",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "busan",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Korea turns sharply colder on Friday, with frost across the country",
+   "src": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/korea/heavy-snow-fierce-winds-to-hit-gangwon-before-nationwide-freeze/13025646"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r238",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "valencia",
+   "sev": 1,
+   "days": 1,
+   "h": "Widespread rain, heavy in places, due around Valencia on Friday",
+   "src": "El Debate, from Spain's Aemet",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261214/aemet-anuncia-regreso-lluvias-comunidad-valenciana-cuatro-dias-zonas-esperan_491575.html"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r239",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "seattle",
+   "sev": 1,
+   "days": 1,
+   "h": "Heavy rain and mountain snow hold over Washington into the weekend",
+   "src": "Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/pacific-storm-train-keeps-rolling-170858071.html"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r240",
+   "cat": "energy",
+   "tpl": "lngspike",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Germany's gas stores are at a record low for mid-December",
+   "src": "IntelliNews",
+   "url": "https://finance.yahoo.com/energy/articles/germanys-gas-stores-sink-record-142136887.html"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r241",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Gdańsk's Christmas market runs until 23 December",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r242",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-18:neu",
