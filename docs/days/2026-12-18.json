@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "v": 1,
  "seed": "2026-12-18",
- "made": "2026-12-16",
+ "made": "2026-12-17",
  "events": [
   {
    "start": "2026-12-18",
@@ -13,21 +13,21 @@
    "sev": 1,
    "days": 1,
    "lead": true,
-   "h": "Korea turns sharply colder on Friday, with frost across the country",
-   "src": "Korea JoongAng Daily",
-   "url": "https://www.koreajoongangdaily.com/korea/heavy-snow-fierce-winds-to-hit-gangwon-before-nationwide-freeze/13025646"
+   "h": "Busan drops to 3°C on Friday as winter cold grips Korea",
+   "src": "Point Daily, from Korea's weather agency",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330406"
   },
   {
    "start": "2026-12-18",
-   "id": "r238",
+   "id": "r243",
    "cat": "weather",
    "tpl": "storm",
-   "port": "valencia",
+   "port": "shanghai",
    "sev": 1,
    "days": 1,
-   "h": "Widespread rain, heavy in places, due around Valencia on Friday",
-   "src": "El Debate, from Spain's Aemet",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261214/aemet-anuncia-regreso-lluvias-comunidad-valenciana-cuatro-dias-zonas-esperan_491575.html"
+   "h": "Wind and heavier rain reach Shanghai on Friday and Saturday",
+   "src": "Guangming Daily",
+   "url": "https://m.gmw.cn/2026-12/17/content_1304595874.htm"
   },
   {
    "start": "2026-12-18",
@@ -37,21 +37,45 @@
    "port": "seattle",
    "sev": 1,
    "days": 1,
-   "h": "Heavy rain and mountain snow hold over Washington into the weekend",
-   "src": "Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/pacific-storm-train-keeps-rolling-170858071.html"
+   "h": "Showers and breezy winds linger around Seattle into Friday morning",
+   "src": "FOX 13 Seattle",
+   "url": "https://www.fox13seattle.com/weather/active-weather-pattern-brings-week-full-rain-mountain-snow"
   },
   {
    "start": "2026-12-18",
-   "id": "r240",
-   "cat": "energy",
-   "tpl": "lngspike",
-   "port": "hamburg",
+   "id": "r244",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "genoa",
    "sev": 1,
    "days": 1,
-   "h": "Germany's gas stores are at a record low for mid-December",
-   "src": "IntelliNews",
-   "url": "https://finance.yahoo.com/energy/articles/germanys-gas-stores-sink-record-142136887.html"
+   "h": "Rain and rough seas are forecast around Genoa on Friday",
+   "src": "Genova24, from Limet",
+   "url": "https://www.genova24.it/2026/12/meteo-limet-previsioni-liguria-2-483937/"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r245",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "montreal",
+   "sev": 1,
+   "days": 1,
+   "h": "Snow falls on and off in Montreal on Friday",
+   "src": "Environment Canada",
+   "url": "https://meteo.gc.ca/fr/location/index.html?coords=45.529%2C-73.562"
+  },
+  {
+   "start": "2026-12-18",
+   "id": "r246",
+   "cat": "weather",
+   "tpl": "heatwave",
+   "port": "fremantle",
+   "sev": 1,
+   "days": 1,
+   "h": "Perth stays hot on Friday, with a high of 35°C",
+   "src": "Bureau of Meteorology, Australia",
+   "url": "https://www.bom.gov.au/places/wa/east-perth/forecast/"
   },
   {
    "start": "2026-12-18",
@@ -67,15 +91,14 @@
   },
   {
    "start": "2026-12-18",
-   "id": "r242",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "jebelali",
-   "sev": 1,
+   "id": "r247",
+   "cat": "tech",
+   "tpl": "chipshortage",
+   "sev": 2,
    "days": 1,
-   "h": "Dubai Shopping Festival runs until 17 January",
-   "src": "TradeArabia",
-   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+   "h": "Memory chips stay scarce, with shortages expected to last through 2027",
+   "src": "DigitalToday",
+   "url": "https://www.digitaltoday.co.kr/en/view/140181/samsung-electronics-sk-hynix-warn-of-dram-shortage-research-firms-see-prices-falling-from-2028"
   }
  ],
  "gen": [
@@ -184,5 +207,6 @@
    "port": "melbourne",
    "good": "cars"
   }
- ]
+ ],
+ "final": true
 }

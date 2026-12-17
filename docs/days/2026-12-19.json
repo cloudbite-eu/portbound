@@ -2,8 +2,70 @@
  "date": "2026-12-19",
  "v": 1,
  "seed": "2026-12-19",
- "made": "2026-12-16",
- "events": [],
+ "made": "2026-12-17",
+ "events": [
+  {
+   "start": "2026-12-19",
+   "id": "r248",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Hamburg's Christmas parade makes its last Advent Saturday march",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r249",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "shanghai",
+   "sev": 1,
+   "days": 1,
+   "h": "Moderate to heavy rain is forecast for Shanghai on Saturday",
+   "src": "Guangming Daily",
+   "url": "https://m.gmw.cn/2026-12/17/content_1304595874.htm"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r250",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "valencia",
+   "sev": 1,
+   "days": 1,
+   "h": "Strong gusts are possible inland from Valencia on Saturday afternoon",
+   "src": "El Debate, from Spain's Aemet",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/aemet-pone-fecha-regreso-lluvias-comunidad-valenciana-este-jueves-cambia-tiempo_492488.html"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r251",
+   "cat": "weather",
+   "tpl": "heatwave",
+   "port": "fremantle",
+   "sev": 1,
+   "days": 1,
+   "h": "Perth reaches 35°C again on Saturday",
+   "src": "Bureau of Meteorology, Australia",
+   "url": "https://www.bom.gov.au/places/wa/east-perth/forecast/"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r252",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-19:neu",
