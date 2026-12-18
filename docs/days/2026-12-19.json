@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "v": 1,
  "seed": "2026-12-19",
- "made": "2026-12-17",
+ "made": "2026-12-18",
  "events": [
   {
    "start": "2026-12-19",
@@ -31,25 +31,13 @@
   },
   {
    "start": "2026-12-19",
-   "id": "r250",
-   "cat": "weather",
-   "tpl": "storm",
-   "port": "valencia",
-   "sev": 1,
-   "days": 1,
-   "h": "Strong gusts are possible inland from Valencia on Saturday afternoon",
-   "src": "El Debate, from Spain's Aemet",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/aemet-pone-fecha-regreso-lluvias-comunidad-valenciana-este-jueves-cambia-tiempo_492488.html"
-  },
-  {
-   "start": "2026-12-19",
    "id": "r251",
    "cat": "weather",
    "tpl": "heatwave",
    "port": "fremantle",
    "sev": 1,
    "days": 1,
-   "h": "Perth reaches 35°C again on Saturday",
+   "h": "Perth heads for 37°C on Saturday",
    "src": "Bureau of Meteorology, Australia",
    "url": "https://www.bom.gov.au/places/wa/east-perth/forecast/"
   },
@@ -64,6 +52,30 @@
    "h": "Dubai Shopping Festival runs until 17 January",
    "src": "TradeArabia",
    "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r253",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "barcelona",
+   "sev": 1,
+   "days": 1,
+   "h": "Rough seas warning for the Barcelona coast on Saturday",
+   "src": "Meteoalarm (EUMETNET)",
+   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain"
+  },
+  {
+   "start": "2026-12-19",
+   "id": "r254",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
+   "sev": 2,
+   "days": 1,
+   "h": "Diesel on the US East Coast costs 40% more than last year",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
   }
  ],
  "gen": [
@@ -172,5 +184,6 @@
    "start": "2026-12-19",
    "days": 1
   }
- ]
+ ],
+ "final": true
 }

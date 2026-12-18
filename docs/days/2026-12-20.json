@@ -2,8 +2,33 @@
  "date": "2026-12-20",
  "v": 1,
  "seed": "2026-12-20",
- "made": "2026-12-17",
- "events": [],
+ "made": "2026-12-18",
+ "events": [
+  {
+   "start": "2026-12-20",
+   "id": "r255",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Gdańsk's Christmas market runs until 23 December",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r256",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-19:neu",
