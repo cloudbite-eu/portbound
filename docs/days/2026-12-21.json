@@ -2,8 +2,82 @@
  "date": "2026-12-21",
  "v": 1,
  "seed": "2026-12-21",
- "made": "2026-12-18",
- "events": [],
+ "made": "2026-12-19",
+ "events": [
+  {
+   "start": "2026-12-21",
+   "id": "r263",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Gdańsk's Christmas market runs until 23 December",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r264",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r265",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r266",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "seattle",
+   "sev": 1,
+   "days": 1,
+   "h": "Snow could fall to low levels around Seattle on Monday morning",
+   "src": "Secret Seattle, from the National Weather Service",
+   "url": "https://secretseattle.co/weather-forecast-seattle-snow-christmas-2026/"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r267",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r257",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 2,
+   "days": 2,
+   "h": "Snow heads for Tokyo on Sunday night, heaviest early Monday",
+   "src": "Deep Arrival, from the Japan Meteorological Agency",
+   "url": "https://deeparrival.com/news/tokyo-kanto-snow-december-20-21-2026-flights-trains/"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-21:neu",

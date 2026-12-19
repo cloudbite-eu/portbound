@@ -2,8 +2,82 @@
  "date": "2026-12-20",
  "v": 1,
  "seed": "2026-12-20",
- "made": "2026-12-18",
+ "made": "2026-12-19",
  "events": [
+  {
+   "start": "2026-12-20",
+   "id": "r257",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 2,
+   "days": 2,
+   "lead": true,
+   "h": "Snow heads for Tokyo on Sunday night, heaviest early Monday",
+   "src": "Deep Arrival, from the Japan Meteorological Agency",
+   "url": "https://deeparrival.com/news/tokyo-kanto-snow-december-20-21-2026-flights-trains/"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r258",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "busan",
+   "sev": 1,
+   "days": 1,
+   "h": "Korea wakes below freezing on Sunday, with heavy snow in Gangwon",
+   "src": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/korea/bitter-cold-over-weekend-heavy-snow-expected-in-gangwon-and-jeju/13031146"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r259",
+   "cat": "weather",
+   "tpl": "heatwave",
+   "port": "fremantle",
+   "sev": 1,
+   "days": 1,
+   "h": "Perth stays hot on Sunday, with a high of 32°C",
+   "src": "Bureau of Meteorology, Australia",
+   "url": "https://www.bom.gov.au/places/wa/east-perth/forecast/"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r260",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "seattle",
+   "sev": 1,
+   "days": 1,
+   "h": "Rain mixed with snow reaches Seattle on Sunday",
+   "src": "Secret Seattle, from the National Weather Service",
+   "url": "https://secretseattle.co/weather-forecast-seattle-snow-christmas-2026/"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r261",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-20",
+   "id": "r262",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
   {
    "start": "2026-12-20",
    "id": "r255",
@@ -126,5 +200,6 @@
    "days": 2,
    "port": "sydney"
   }
- ]
+ ],
+ "final": true
 }
