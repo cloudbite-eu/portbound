@@ -2,8 +2,44 @@
  "date": "2026-12-21",
  "v": 1,
  "seed": "2026-12-21",
- "made": "2026-12-19",
+ "made": "2026-12-20",
  "events": [
+  {
+   "start": "2026-12-21",
+   "id": "r268",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "valencia",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Rough seas on the Valencia coast early Monday",
+   "src": "Meteoalarm (EUMETNET)",
+   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r266",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "seattle",
+   "sev": 1,
+   "days": 1,
+   "h": "Wet snow could reach Seattle's lowlands early Monday",
+   "src": "MyNorthwest, from the National Weather Service",
+   "url": "https://mynorthwest.com/pacific-northwest-weather/snow-in-seattle/4312947"
+  },
+  {
+   "start": "2026-12-21",
+   "id": "r269",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "singapore",
+   "sev": 2,
+   "days": 1,
+   "h": "Ship fuel in Singapore costs two-thirds more than in January",
+   "src": "Hellenic Shipping News"
+  },
   {
    "start": "2026-12-21",
    "id": "r263",
@@ -18,15 +54,15 @@
   },
   {
    "start": "2026-12-21",
-   "id": "r264",
-   "cat": "food",
-   "tpl": "festival",
-   "port": "hamburg",
+   "id": "r270",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "busan",
    "sev": 1,
    "days": 1,
-   "h": "Hamburg's Christmas market on the Rathausmarkt runs until 23 December",
-   "src": "hamburg.de",
-   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+   "h": "Snow and rain linger over Korea's southeast on Monday morning",
+   "src": "Kyunghyang Shinmun, from Korea's weather agency",
+   "url": "https://www.khan.co.kr/en/article/202612171728007"
   },
   {
    "start": "2026-12-21",
@@ -39,18 +75,6 @@
    "h": "Dubai Shopping Festival runs until 17 January",
    "src": "TradeArabia",
    "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
-  },
-  {
-   "start": "2026-12-21",
-   "id": "r266",
-   "cat": "weather",
-   "tpl": "coldsnap",
-   "port": "seattle",
-   "sev": 1,
-   "days": 1,
-   "h": "Snow could fall to low levels around Seattle on Monday morning",
-   "src": "Secret Seattle, from the National Weather Service",
-   "url": "https://secretseattle.co/weather-forecast-seattle-snow-christmas-2026/"
   },
   {
    "start": "2026-12-21",
@@ -180,5 +204,6 @@
    "a": "melbourne",
    "b": "brisbane"
   }
- ]
+ ],
+ "final": true
 }
