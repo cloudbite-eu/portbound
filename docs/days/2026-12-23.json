@@ -2,8 +2,82 @@
  "date": "2026-12-23",
  "v": 1,
  "seed": "2026-12-23",
- "made": "2026-12-20",
- "events": [],
+ "made": "2026-12-21",
+ "events": [
+  {
+   "start": "2026-12-23",
+   "id": "r281",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "Heavy rain, wind and coastal flooding reach New York late Wednesday",
+   "src": "Weatherboy, from the National Weather Service",
+   "url": "https://weatherboy.com/powerful-pre-christmas-storm-threatens-central-eastern-u-s-travel/"
+  },
+  {
+   "start": "2026-12-23",
+   "id": "r282",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "savannah",
+   "sev": 1,
+   "days": 1,
+   "h": "Heavy rain and storms are possible across Georgia on Wednesday",
+   "src": "Weatherboy, from the National Weather Service",
+   "url": "https://weatherboy.com/powerful-pre-christmas-storm-threatens-central-eastern-u-s-travel/"
+  },
+  {
+   "start": "2026-12-23",
+   "id": "r277",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "gdansk",
+   "sev": 1,
+   "days": 1,
+   "h": "Last day of Gdańsk's Christmas market",
+   "src": "Super Express",
+   "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+  },
+  {
+   "start": "2026-12-23",
+   "id": "r278",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Last day of Hamburg's Christmas market on the Rathausmarkt",
+   "src": "hamburg.de",
+   "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  },
+  {
+   "start": "2026-12-23",
+   "id": "r279",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-23",
+   "id": "r280",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-23:neu",
