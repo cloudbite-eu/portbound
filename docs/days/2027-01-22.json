@@ -1,0 +1,109 @@
+{
+ "date": "2027-01-22",
+ "v": 1,
+ "seed": "2027-01-22",
+ "made": "2026-12-23",
+ "events": [],
+ "gen": [
+  {
+   "id": "h:2027-01-22:neu",
+   "tpl": "coldsnap",
+   "sev": 3,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "antwerp"
+  },
+  {
+   "id": "h:2027-01-22:med",
+   "tpl": "dutyup",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "istanbul"
+  },
+  {
+   "id": "h:2027-01-22:nae",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "baltimore"
+  },
+  {
+   "id": "h:2027-01-22:ngm",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "a": "miami",
+   "b": "cartagena"
+  },
+  {
+   "id": "h:2027-01-22:naw",
+   "tpl": "lngspike",
+   "sev": 3,
+   "start": "2027-01-22",
+   "days": 2,
+   "port": "manzanillo"
+  },
+  {
+   "id": "h:2027-01-22:sam",
+   "tpl": "surplus",
+   "sev": 3,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "callao",
+   "good": "phones"
+  },
+  {
+   "id": "h:2027-01-22:eas",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "shanghai"
+  },
+  {
+   "id": "h:2027-01-22:sea",
+   "tpl": "lngspike",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "portklang"
+  },
+  {
+   "id": "h:2027-01-22:sas",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "colombo"
+  },
+  {
+   "id": "h:2027-01-22:afw",
+   "tpl": "festival",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 1,
+   "port": "abidjan"
+  },
+  {
+   "id": "h:2027-01-22:afs",
+   "tpl": "storm",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 2,
+   "a": "mombasa",
+   "b": "maputo"
+  },
+  {
+   "id": "h:2027-01-22:oce",
+   "tpl": "pirates",
+   "sev": 2,
+   "start": "2027-01-22",
+   "days": 2,
+   "a": "auckland",
+   "b": "fremantle"
+  }
+ ]
+}

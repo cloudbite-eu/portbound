@@ -2,8 +2,21 @@
  "date": "2026-12-26",
  "v": 1,
  "seed": "2026-12-26",
- "made": "2026-12-21",
- "events": [],
+ "made": "2026-12-23",
+ "events": [
+  {
+   "start": "2026-12-24",
+   "id": "r288",
+   "cat": "ports",
+   "tpl": "crane",
+   "port": "jakarta",
+   "sev": 1,
+   "days": 3,
+   "h": "Indonesia limits big trucks on its roads until 5 January",
+   "src": "Katadata",
+   "url": "https://katadata.co.id/berita/industri/6b1259f80b096/pemerintah-batasi-angkutan-barang-19-hari-saat-nataru-cek-jadwalnya"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-26:neu",

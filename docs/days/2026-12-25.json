@@ -2,8 +2,46 @@
  "date": "2026-12-25",
  "v": 1,
  "seed": "2026-12-25",
- "made": "2026-12-21",
- "events": [],
+ "made": "2026-12-23",
+ "events": [
+  {
+   "start": "2026-12-25",
+   "id": "r289",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r290",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Panama Canal cuts its deepest draft to 49 feet from 27 December",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
+  {
+   "start": "2026-12-24",
+   "id": "r288",
+   "cat": "ports",
+   "tpl": "crane",
+   "port": "jakarta",
+   "sev": 1,
+   "days": 3,
+   "h": "Indonesia limits big trucks on its roads until 5 January",
+   "src": "Katadata",
+   "url": "https://katadata.co.id/berita/industri/6b1259f80b096/pemerintah-batasi-angkutan-barang-19-hari-saat-nataru-cek-jadwalnya"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-25:neu",
