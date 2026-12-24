@@ -2,8 +2,44 @@
  "date": "2026-12-26",
  "v": 1,
  "seed": "2026-12-26",
- "made": "2026-12-23",
+ "made": "2026-12-24",
  "events": [
+  {
+   "start": "2026-12-26",
+   "id": "r295",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Rain and storm gusts on the North Sea coast on Boxing Day",
+   "src": "wetter.net",
+   "url": "https://www.wetter.net/wetter-news/sturmboeen-im-norden-nach-weihnachten-sehr-mild-und-regnerisch"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r291",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "shanghai",
+   "sev": 2,
+   "days": 2,
+   "h": "Cold wave sweeps eastern China, temperatures down 8 to 10°C",
+   "src": "Guangming Daily, from China's weather agency",
+   "url": "https://m.gmw.cn/2026-12/22/content_1304597460.htm"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r292",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "singapore",
+   "sev": 1,
+   "days": 2,
+   "h": "Ship fuel in Singapore booked up to 18 days ahead",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/"
+  },
   {
    "start": "2026-12-24",
    "id": "r288",

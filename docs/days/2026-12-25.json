@@ -2,8 +2,57 @@
  "date": "2026-12-25",
  "v": 1,
  "seed": "2026-12-25",
- "made": "2026-12-23",
+ "made": "2026-12-24",
  "events": [
+  {
+   "start": "2026-12-25",
+   "id": "r291",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "shanghai",
+   "sev": 2,
+   "days": 2,
+   "lead": true,
+   "h": "Cold wave sweeps eastern China, temperatures down 8 to 10°C",
+   "src": "Guangming Daily, from China's weather agency",
+   "url": "https://m.gmw.cn/2026-12/22/content_1304597460.htm"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r292",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "singapore",
+   "sev": 1,
+   "days": 2,
+   "h": "Ship fuel in Singapore booked up to 18 days ahead",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r293",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "sydney",
+   "sev": 1,
+   "days": 1,
+   "h": "Showers and possible thunderstorms on the New South Wales coast at Christmas",
+   "src": "Bureau of Meteorology, Australia",
+   "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
+  },
+  {
+   "start": "2026-12-25",
+   "id": "r294",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "Much colder Christmas Day in New York after the storm",
+   "src": "NBC New York",
+   "url": "https://www.nbcnewyork.com/news/local/christmas-eve-storm-rain-wind-nyc/6587362/"
+  },
   {
    "start": "2026-12-25",
    "id": "r289",
@@ -149,5 +198,6 @@
    "start": "2026-12-25",
    "days": 1
   }
- ]
+ ],
+ "final": true
 }
