@@ -2,8 +2,45 @@
  "date": "2026-12-27",
  "v": 1,
  "seed": "2026-12-27",
- "made": "2026-12-24",
- "events": [],
+ "made": "2026-12-25",
+ "events": [
+  {
+   "start": "2026-12-27",
+   "id": "r300",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 1,
+   "days": 1,
+   "h": "Heavy snow forecast for Japan's Sea of Japan coast on Sunday",
+   "src": "Japan Meteorological Agency",
+   "url": "https://www.jma.go.jp/jma/press/2612/24a/20261224.html"
+  },
+  {
+   "start": "2026-12-26",
+   "id": "r296",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "melbourne",
+   "sev": 2,
+   "days": 2,
+   "h": "Boxing Day Test opens at the Melbourne Cricket Ground",
+   "src": "Melbourne Cricket Ground",
+   "url": "https://www.mcg.org.au/news/2026/march/international-cricket-schedule-confirmed-for-202627"
+  },
+  {
+   "start": "2026-12-26",
+   "id": "r298",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 2,
+   "h": "Oil product stocks at the UAE's Fujairah hub fall by a quarter",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils/"
+  }
+ ],
  "gen": [
   {
    "id": "h:2026-12-27:neu",

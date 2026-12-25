@@ -2,8 +2,57 @@
  "date": "2026-12-26",
  "v": 1,
  "seed": "2026-12-26",
- "made": "2026-12-24",
+ "made": "2026-12-25",
  "events": [
+  {
+   "start": "2026-12-26",
+   "id": "r296",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "melbourne",
+   "sev": 2,
+   "days": 2,
+   "lead": true,
+   "h": "Boxing Day Test opens at the Melbourne Cricket Ground",
+   "src": "Melbourne Cricket Ground",
+   "url": "https://www.mcg.org.au/news/2026/march/international-cricket-schedule-confirmed-for-202627"
+  },
+  {
+   "start": "2026-12-26",
+   "id": "r297",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "sydney",
+   "sev": 1,
+   "days": 1,
+   "h": "Sydney to Hobart yacht race starts on Sydney Harbour",
+   "src": "NSW Government",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/rolex-sydney-hobart-yacht-race-2026"
+  },
+  {
+   "start": "2026-12-26",
+   "id": "r298",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 2,
+   "h": "Oil product stocks at the UAE's Fujairah hub fall by a quarter",
+   "src": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils/"
+  },
+  {
+   "start": "2026-12-26",
+   "id": "r299",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "oakland",
+   "sev": 1,
+   "days": 1,
+   "h": "Second Pacific storm brings rain and heavy mountain snow to Northern California",
+   "src": "The Watchers, from the National Weather Service",
+   "url": "https://watchers.news/2026/12/24/sierra-nevada-winter-storm/"
+  },
   {
    "start": "2026-12-26",
    "id": "r295",
@@ -154,5 +203,6 @@
    "days": 1,
    "port": "melbourne"
   }
- ]
+ ],
+ "final": true
 }
