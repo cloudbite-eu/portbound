@@ -2,8 +2,22 @@
  "date": "2027-01-02",
  "v": 1,
  "seed": "2027-01-02",
- "made": "2026-12-25",
- "events": [],
+ "made": "2026-12-26",
+ "events": [
+  {
+   "start": "2026-12-27",
+   "id": "r301",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 3,
+   "days": 7,
+   "h": "Panama Canal cuts the draft limit for its largest locks",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  }
+ ],
  "gen": [
   {
    "id": "h:2027-01-02:neu",
