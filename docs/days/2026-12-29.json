@@ -2,8 +2,33 @@
  "date": "2026-12-29",
  "v": 1,
  "seed": "2026-12-29",
- "made": "2026-12-26",
+ "made": "2026-12-27",
  "events": [
+  {
+   "start": "2026-12-29",
+   "id": "r313",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-28",
+   "id": "r312",
+   "cat": "food",
+   "tpl": "surplus",
+   "port": "hochiminh",
+   "good": "coffee",
+   "sev": 1,
+   "days": 2,
+   "h": "Vietnam heads for a record coffee crop this season",
+   "src": "USDA Foreign Agricultural Service",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf"
+  },
   {
    "start": "2026-12-27",
    "id": "r301",

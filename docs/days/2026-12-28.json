@@ -2,8 +2,46 @@
  "date": "2026-12-28",
  "v": 1,
  "seed": "2026-12-28",
- "made": "2026-12-26",
+ "made": "2026-12-27",
  "events": [
+  {
+   "start": "2026-12-28",
+   "id": "r310",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "newyork",
+   "sev": 2,
+   "days": 1,
+   "lead": true,
+   "h": "Nor'easter brings heavy rain and strong winds to New York",
+   "src": "ABC7 New York",
+   "url": "https://abc7ny.com/live-updates/nyc-noreaster-live-updates-flood-watch-wind-rain/20197312/"
+  },
+  {
+   "start": "2026-12-28",
+   "id": "r311",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "losangeles",
+   "sev": 1,
+   "days": 1,
+   "h": "Diesel costs about a third more than a year ago",
+   "src": "FleetOwner",
+   "url": "https://www.fleetowner.com/emissions-efficiency/news/55426840/us-diesel-prices-fall-to-479-as-crude-oil-rebounds"
+  },
+  {
+   "start": "2026-12-28",
+   "id": "r312",
+   "cat": "food",
+   "tpl": "surplus",
+   "port": "hochiminh",
+   "good": "coffee",
+   "sev": 1,
+   "days": 2,
+   "h": "Vietnam heads for a record coffee crop this season",
+   "src": "USDA Foreign Agricultural Service",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf"
+  },
   {
    "start": "2026-12-28",
    "id": "r305",
@@ -41,18 +79,6 @@
    "h": "Brazil heads for a record coffee crop this season",
    "src": "USDA Foreign Agricultural Service",
    "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf"
-  },
-  {
-   "start": "2026-12-27",
-   "id": "r303",
-   "cat": "weather",
-   "tpl": "storm",
-   "port": "newyork",
-   "sev": 2,
-   "days": 2,
-   "h": "Nor'easter brings heavy rain to New York Sunday night into Monday",
-   "src": "Daily Voice",
-   "url": "https://dailyvoice.com/article/post-christmas-noreaster-could-drop-6-to-12-inches-of-snow-in-spots-heres-when-where/"
   }
  ],
  "gen": [
@@ -156,5 +182,6 @@
    "days": 1,
    "port": "melbourne"
   }
- ]
+ ],
+ "final": true
 }
