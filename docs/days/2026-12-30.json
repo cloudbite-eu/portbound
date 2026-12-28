@@ -2,8 +2,44 @@
  "date": "2026-12-30",
  "v": 1,
  "seed": "2026-12-30",
- "made": "2026-12-27",
+ "made": "2026-12-28",
  "events": [
+  {
+   "start": "2026-12-30",
+   "id": "r317",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "losangeles",
+   "sev": 2,
+   "days": 2,
+   "h": "Heavy rain forecast for Southern California through New Year's Day",
+   "src": "The Watchers, from the National Weather Service",
+   "url": "https://watchers.news/2026/12/27/multiple-atmospheric-rivers-to-bring-heavy-rain-and-mountain-snow-to-the-us-west-coast/"
+  },
+  {
+   "start": "2026-12-30",
+   "id": "r318",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 1,
+   "days": 2,
+   "h": "Heavy snow forecast for Japan's Sea of Japan coast over New Year",
+   "src": "inkl, from the Japan Meteorological Agency",
+   "url": "https://www.inkl.com/news/heavy-snow-expected-across-nation-for-new-year-period"
+  },
+  {
+   "start": "2026-12-29",
+   "id": "r314",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "oakland",
+   "sev": 2,
+   "days": 2,
+   "h": "Atmospheric river brings heavy rain and flood watch to the Bay Area",
+   "src": "The Watchers, from the National Weather Service",
+   "url": "https://watchers.news/2026/12/27/multiple-atmospheric-rivers-to-bring-heavy-rain-and-mountain-snow-to-the-us-west-coast/"
+  },
   {
    "start": "2026-12-27",
    "id": "r301",
