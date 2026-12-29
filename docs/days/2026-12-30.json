@@ -2,8 +2,57 @@
  "date": "2026-12-30",
  "v": 1,
  "seed": "2026-12-30",
- "made": "2026-12-28",
+ "made": "2026-12-29",
  "events": [
+  {
+   "start": "2026-12-30",
+   "id": "r320",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Stormy gusts forecast on Germany's North Sea coast",
+   "src": "Nacionale, from the Deutscher Wetterdienst",
+   "url": "https://www.nacionale.com/de/articles/wie-wird-das-wetter-an-silvester-2026-dwd-schnee-sturm-nordsee-neujahr"
+  },
+  {
+   "start": "2026-12-30",
+   "id": "r321",
+   "cat": "energy",
+   "tpl": "lngspike",
+   "port": "rotterdam",
+   "sev": 2,
+   "days": 2,
+   "h": "EU ban on Russian LNG imports starts on New Year's Day",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+  },
+  {
+   "start": "2026-12-30",
+   "id": "r322",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2026-12-30",
+   "id": "r323",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "genoa",
+   "sev": 1,
+   "days": 2,
+   "h": "Heavy rain forecast for northwest Italy from Wednesday afternoon",
+   "src": "Meteored",
+   "url": "https://www.ilmeteo.net/notizie/previsioni/fino-a-70-mm-di-pioggia-dal-30-dicembre-arriva-l-ultima-perturbazione-del-2026-ecco-le-regioni-piu-a-rischio.html"
+  },
   {
    "start": "2026-12-30",
    "id": "r317",
@@ -15,18 +64,6 @@
    "h": "Heavy rain forecast for Southern California through New Year's Day",
    "src": "The Watchers, from the National Weather Service",
    "url": "https://watchers.news/2026/12/27/multiple-atmospheric-rivers-to-bring-heavy-rain-and-mountain-snow-to-the-us-west-coast/"
-  },
-  {
-   "start": "2026-12-30",
-   "id": "r318",
-   "cat": "weather",
-   "tpl": "coldsnap",
-   "port": "yokohama",
-   "sev": 1,
-   "days": 2,
-   "h": "Heavy snow forecast for Japan's Sea of Japan coast over New Year",
-   "src": "inkl, from the Japan Meteorological Agency",
-   "url": "https://www.inkl.com/news/heavy-snow-expected-across-nation-for-new-year-period"
   },
   {
    "start": "2026-12-29",
@@ -154,5 +191,6 @@
    "days": 2,
    "port": "brisbane"
   }
- ]
+ ],
+ "final": true
 }
