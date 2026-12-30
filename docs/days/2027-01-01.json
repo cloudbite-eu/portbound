@@ -2,8 +2,32 @@
  "date": "2027-01-01",
  "v": 1,
  "seed": "2027-01-01",
- "made": "2026-12-29",
+ "made": "2026-12-30",
  "events": [
+  {
+   "start": "2027-01-01",
+   "id": "r330",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "losangeles",
+   "sev": 2,
+   "days": 1,
+   "h": "Storm keeps soaking Southern California on New Year's Day",
+   "src": "FOX 11 Los Angeles, from the National Weather Service",
+   "url": "https://www.foxla.com/news/southern-california-weather-new-years-storms-high-surf-expected"
+  },
+  {
+   "start": "2027-01-01",
+   "id": "r331",
+   "cat": "energy",
+   "tpl": "lngspike",
+   "port": "rotterdam",
+   "sev": 2,
+   "days": 1,
+   "h": "EU ban on Russian LNG imports takes effect",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+  },
   {
    "start": "2026-12-31",
    "id": "r327",
@@ -14,7 +38,7 @@
    "days": 2,
    "h": "Low pressure brings stormy weather across Japan over New Year",
    "src": "Weathernews",
-   "url": "https://weathernews.jp/news/202612/270121/"
+   "url": "https://weathernews.jp/news/202612/280241/"
   },
   {
    "start": "2026-12-27",
