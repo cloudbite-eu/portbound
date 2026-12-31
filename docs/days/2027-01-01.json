@@ -154,5 +154,6 @@
    "a": "sydney",
    "b": "auckland"
   }
- ]
+ ],
+ "final": true
 }
