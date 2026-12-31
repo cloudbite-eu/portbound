@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "v": 1,
  "seed": "2027-01-01",
- "made": "2026-12-30",
+ "made": "2026-12-31",
  "events": [
   {
    "start": "2027-01-01",
@@ -27,6 +27,43 @@
    "h": "EU ban on Russian LNG imports takes effect",
    "src": "gCaptain",
    "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+  },
+  {
+   "start": "2027-01-01",
+   "id": "r332",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "hamburg",
+   "sev": 1,
+   "days": 1,
+   "h": "Storm gusts forecast on Germany's coasts on New Year's Day",
+   "src": "Nacionale, from the Deutscher Wetterdienst",
+   "url": "https://www.nacionale.com/de/articles/wie-wird-das-wetter-an-silvester-2026-dwd-schnee-sturm-nordsee-neujahr"
+  },
+  {
+   "start": "2027-01-01",
+   "id": "r333",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "lead": true,
+   "h": "Dubai Shopping Festival opens the new year, running until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2027-01-01",
+   "id": "r334",
+   "cat": "energy",
+   "tpl": "fuelspike",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "East Coast diesel costs about a third more than a year ago",
+   "src": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/"
   },
   {
    "start": "2026-12-31",
@@ -154,5 +191,6 @@
    "a": "sydney",
    "b": "auckland"
   }
- ]
+ ],
+ "final": true
 }

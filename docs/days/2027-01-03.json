@@ -2,8 +2,21 @@
  "date": "2027-01-03",
  "v": 1,
  "seed": "2027-01-03",
- "made": "2026-12-30",
- "events": [],
+ "made": "2026-12-31",
+ "events": [
+  {
+   "start": "2027-01-02",
+   "id": "r335",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 2,
+   "days": 2,
+   "h": "Heavy snow forecast for Japan's Sea of Japan coast this weekend",
+   "src": "Weathernews",
+   "url": "https://weathernews.jp/news/202612/280241/"
+  }
+ ],
  "gen": [
   {
    "id": "h:2027-01-03:neu",
