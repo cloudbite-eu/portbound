@@ -2,8 +2,32 @@
  "date": "2027-01-02",
  "v": 1,
  "seed": "2027-01-02",
- "made": "2026-12-30",
+ "made": "2026-12-31",
  "events": [
+  {
+   "start": "2027-01-02",
+   "id": "r335",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 2,
+   "days": 2,
+   "h": "Heavy snow forecast for Japan's Sea of Japan coast this weekend",
+   "src": "Weathernews",
+   "url": "https://weathernews.jp/news/202612/280241/"
+  },
+  {
+   "start": "2027-01-02",
+   "id": "r336",
+   "cat": "weather",
+   "tpl": "storm",
+   "port": "newyork",
+   "sev": 1,
+   "days": 1,
+   "h": "Snow and rain storm reaches the Northeast coast on Saturday",
+   "src": "AccuWeather",
+   "url": "https://www.accuweather.com/en/winter-weather/storm-with-snow-rain-to-dip-from-midwest-to-northeast-new-years-day-to-saturday/1982464"
+  },
   {
    "start": "2026-12-27",
    "id": "r301",
