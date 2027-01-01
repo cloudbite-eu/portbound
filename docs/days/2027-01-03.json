@@ -2,8 +2,46 @@
  "date": "2027-01-03",
  "v": 1,
  "seed": "2027-01-03",
- "made": "2026-12-30",
- "events": [],
+ "made": "2027-01-01",
+ "events": [
+  {
+   "start": "2027-01-03",
+   "id": "r341",
+   "cat": "ports",
+   "tpl": "lanelimit",
+   "a": "veracruz",
+   "b": "losangeles",
+   "sev": 3,
+   "days": 1,
+   "h": "Panama Canal keeps a lower draft limit at its largest locks",
+   "src": "Panama Canal Authority",
+   "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+  },
+  {
+   "start": "2027-01-03",
+   "id": "r342",
+   "cat": "food",
+   "tpl": "festival",
+   "port": "jebelali",
+   "sev": 1,
+   "days": 1,
+   "h": "Dubai Shopping Festival runs until 17 January",
+   "src": "TradeArabia",
+   "url": "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17"
+  },
+  {
+   "start": "2027-01-02",
+   "id": "r335",
+   "cat": "weather",
+   "tpl": "coldsnap",
+   "port": "yokohama",
+   "sev": 2,
+   "days": 2,
+   "h": "Heavy snow forecast for Japan's Sea of Japan coast this weekend",
+   "src": "Weathernews",
+   "url": "https://weathernews.jp/news/202612/280241/"
+  }
+ ],
  "gen": [
   {
    "id": "h:2027-01-03:neu",
